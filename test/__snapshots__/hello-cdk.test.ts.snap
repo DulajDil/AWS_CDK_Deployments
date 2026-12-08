@@ -22,7 +22,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
             },
             "/",
             {
-              "Ref": "HelloAPIDeploymentStageprod9702371B",
+              "Ref": "HelloAPIDeploymentStagedevD6DB0FA4",
             },
             "/",
           ],
@@ -48,7 +48,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
             },
             "/",
             {
-              "Ref": "HelloAPIDeploymentStageprod9702371B",
+              "Ref": "HelloAPIDeploymentStagedevD6DB0FA4",
             },
             "/",
           ],
@@ -146,7 +146,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
               },
               "/",
               {
-                "Ref": "HelloAPIDeploymentStageprod9702371B",
+                "Ref": "HelloAPIDeploymentStagedevD6DB0FA4",
               },
               "/*/",
             ],
@@ -260,7 +260,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
       },
       "Type": "AWS::ApiGateway::Deployment",
     },
-    "HelloAPIDeploymentStageprod9702371B": {
+    "HelloAPIDeploymentStagedevD6DB0FA4": {
       "DependsOn": [
         "HelloAPIAccount55AE3404",
       ],
@@ -271,7 +271,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
         "RestApiId": {
           "Ref": "HelloAPI15CE0595",
         },
-        "StageName": "prod",
+        "StageName": "dev",
       },
       "Type": "AWS::ApiGateway::Stage",
     },
@@ -405,7 +405,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
               },
               "/",
               {
-                "Ref": "HelloAPIDeploymentStageprod9702371B",
+                "Ref": "HelloAPIDeploymentStagedevD6DB0FA4",
               },
               "/*/*",
             ],
@@ -500,7 +500,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "34a769b64591a17669bc8a4b516be23929d413bd75ab0bbf709f0db1dd6c5489.zip",
+          "S3Key": "29526e38fc8dd9cbdb654ca7d6744e54e7b7616cb45105d234f394dd6107ac63.zip",
         },
         "Handler": "index.handler",
         "Role": {

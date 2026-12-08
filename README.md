@@ -1,5 +1,7 @@
 # Hello CDK: Lambda + API Gateway
 
+[![CI](https://github.com/DulajDil/AWS_CDK_Deployments/actions/workflows/ci.yml/badge.svg)](https://github.com/DulajDil/AWS_CDK_Deployments/actions/workflows/ci.yml)
+
 A small AWS CDK app that deploys a "Hello, world" API: one TypeScript Lambda behind API Gateway. A clean starting point for serverless APIs.
 
 **Built with:** AWS CDK · Lambda (Node.js 20) · API Gateway · TypeScript · Jest
