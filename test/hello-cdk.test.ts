@@ -13,9 +13,12 @@ describe('HelloCdkStack', () => {
     template = Template.fromStack(stack);
   });
 
-  // Snapshot test - catches unexpected changes
+  // Snapshot test - catches unexpected changes.
+  // Asset hashes are masked: the bundled Lambda's hash differs between
+  // machines (the source map holds local paths), so it would always fail in CI.
   test('matches snapshot', () => {
-    expect(template.toJSON()).toMatchSnapshot();
+    const json = JSON.stringify(template.toJSON()).replace(/[a-f0-9]{64}\.zip/g, 'ASSET_HASH.zip');
+    expect(JSON.parse(json)).toMatchSnapshot();
   });
 
   // Test Lambda function exists

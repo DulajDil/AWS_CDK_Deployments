@@ -500,7 +500,7 @@ exports[`HelloCdkStack matches snapshot 1`] = `
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "29526e38fc8dd9cbdb654ca7d6744e54e7b7616cb45105d234f394dd6107ac63.zip",
+          "S3Key": "ASSET_HASH.zip",
         },
         "Handler": "index.handler",
         "Role": {
